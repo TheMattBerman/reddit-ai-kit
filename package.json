@@ -1,0 +1,8 @@
+{
+  "name": "reddit-ai-kit",
+  "version": "0.9.0",
+  "description": "Node dependency for the kit's browser posting adapters (CDP attach via playwright-core, and the agent-browser CLI). The Python runner has no Node dependency; this is only for the posting hands.",
+  "dependencies": {
+    "playwright-core": "^1.56.0"
+  }
+}

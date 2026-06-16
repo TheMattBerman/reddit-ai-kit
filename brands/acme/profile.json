@@ -1,0 +1,88 @@
+{
+  "brand": "acme",
+  "setup_status": "ready",
+  "website": "https://acmestack.dev",
+  "category": "Reddit marketing software",
+  "category_noun": "Reddit marketing software",
+  "positioning": "Find Reddit threads already ranking on Google for buyer-intent keywords.",
+  "icp": [
+    "SaaS founders",
+    "growth operators",
+    "SEO agencies"
+  ],
+  "buyer_pains": [
+    "manual Reddit research is slow",
+    "AI visibility is opaque"
+  ],
+  "jobs_to_be_done": [
+    "find Reddit threads worth commenting on",
+    "track AI mentions weekly"
+  ],
+  "problem_phrase": "finding Reddit threads that already rank for buyer-intent searches",
+  "job_to_be_done": "find Reddit threads worth entering",
+  "buyer_phrase": "SaaS founder or growth operator",
+  "competitors": [
+    "GummySearch",
+    "F5Bot",
+    "Syften"
+  ],
+  "differentiators": [
+    "Google-ranked Reddit target discovery",
+    "weekly batch workflow",
+    "search/tracking automation with human L0/L1 posting and gated L2 posting"
+  ],
+  "approved_claims": [
+    "helps find Reddit threads ranking on Google",
+    "helps organize weekly Reddit target batches",
+    "supports AI visibility tracking workflows"
+  ],
+  "forbidden_claims": [
+    "guarantees ChatGPT citations",
+    "automates spam posting",
+    "guarantees rankings",
+    "pretends to be an unaffiliated user"
+  ],
+  "operator_identity": "Acme founder/operator",
+  "operator_account_policy": "one_real_account",
+  "affiliation_disclosure": "Full disclosure: I build acme.",
+  "relationship_type": "founder",
+  "voice_samples": [
+    "plainspoken",
+    "operator-first",
+    "useful before promotional",
+    "no hype"
+  ],
+  "risk_tolerance": "conservative",
+  "regulated_category": false,
+  "claim_review_required": false,
+  "required_disclaimers": [],
+  "brand_safety_notes": [
+    "Do not claim guaranteed AI citations.",
+    "Do not imply uncontrolled Reddit posting."
+  ],
+  "keywords": [
+    "best [category_noun] tool",
+    "[competitor] alternative",
+    "how to [problem_phrase]",
+    "[category_noun] for [buyer_phrase]",
+    "tool to [job_to_be_done]"
+  ],
+  "posting": {
+    "days": 30,
+    "comments_per_day": 1,
+    "max_comments_per_week": 5,
+    "min_hours_between_comments": 24,
+    "timezone": "America/Chicago",
+    "require_human_approval": true,
+    "max_removal_rate_before_pause": 0.2
+  },
+  "search": {
+    "provider_order": [
+      "duckduckgo",
+      "manual"
+    ],
+    "results_per_query": 5,
+    "pause_seconds": 0.5,
+    "timeout_seconds": 8
+  }
+}

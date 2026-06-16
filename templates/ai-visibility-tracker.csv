@@ -1,0 +1,5 @@
+week,date,brand,keyword_or_prompt,model,prompt,retrieval_or_browser_mode,brand_mentioned,rank_or_order,cited_sources,exact_wording,answer_url_or_capture,confidence_label,notes
+1,,[brand],[prompt],ChatGPT,[prompt],unknown,,,,,,,empty-template,
+1,,[brand],[prompt],Perplexity,[prompt],unknown,,,,,,,empty-template,
+1,,[brand],[prompt],Gemini,[prompt],unknown,,,,,,,empty-template,
+1,,[brand],[prompt],Claude,[prompt],unknown,,,,,,,empty-template,

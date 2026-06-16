@@ -1,0 +1,2 @@
+week,date,brand,keyword_or_prompt,thread_url,brief_file,posted_url,posted_timestamp,survival_status,upvotes,replies,referral_notes,notes
+1,,[brand],[keyword],[reddit thread URL],drafts/[brief].md,,,,,,,Fill after a human posts an approved comment. Empty/incomplete rows never count as proof.

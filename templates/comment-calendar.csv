@@ -1,0 +1,4 @@
+day,date,keyword_or_prompt,thread_url,subreddit,comment_goal,draft_status,qa_status,posted_url,posted_time,upvotes,replies,status,removal_check,traffic_notes,next_action
+1,,,,,answer question + competitor context,draft,needs QA,,,,,not posted,,,
+2,,,,,answer question + no-product goodwill,draft,needs QA,,,,,not posted,,,
+3,,,,,competitor alternative answer,draft,needs QA,,,,,not posted,,,

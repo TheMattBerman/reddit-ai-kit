@@ -1,0 +1,61 @@
+{
+  "brand": "AcmeStack",
+  "category_noun": "Reddit marketing software",
+  "category": "Reddit marketing software",
+  "website": "https://acmestack.dev",
+  "relationship_type": "builder",
+  "operator_identity": "AcmeStack founder/operator",
+  "operator_account_policy": "one_real_account",
+  "affiliation_disclosure": "Full disclosure: I build AcmeStack.",
+  "buyer_phrase": "SaaS founder or growth operator",
+  "buyer": "SaaS founder or growth operator",
+  "problem_phrase": "finding Reddit threads that already rank for buyer-intent searches",
+  "problem": "finding Reddit threads that already rank for buyer-intent searches",
+  "job_to_be_done": "find commercially relevant Reddit threads before writing comments",
+  "positioning": "Find Reddit discussions that already show up in search and turn them into a weekly human review queue.",
+  "differentiators": [
+    "finds Reddit target threads for buyer-intent keywords and packages them into a weekly review queue",
+    "keeps discovery and tracking automated while comments stay human-written"
+  ],
+  "competitors": ["GummySearch", "F5Bot", "Syften"],
+  "approved_claims": [
+    "helps operators organize Reddit thread research",
+    "keeps target discovery and tracking separate from human-written comments"
+  ],
+  "forbidden_claims": [
+    "guarantees ChatGPT citations",
+    "automates spam posting",
+    "creates fake neutral recommendations"
+  ],
+  "regulated_category": false,
+  "claim_review_required": false,
+  "required_disclaimers": [],
+  "brand_safety_notes": "Disclose affiliation. Do not claim AI citation wins without dated model and prompt evidence.",
+  "keywords": [
+    "best [category] tool",
+    "[competitor] alternative",
+    "how to [problem]",
+    "[category] software for [buyer]",
+    "tool to [job_to_be_done]"
+  ],
+  "posting": {
+    "days": 30,
+    "comments_per_day": 1,
+    "max_comments_per_week": 5,
+    "min_hours_between_comments": 24,
+    "timezone": "America/Chicago",
+    "require_human_approval": true,
+    "max_removal_rate_before_pause": 0.2
+  },
+  "search": {
+    "provider_order": ["duckduckgo", "manual"],
+    "results_per_query": 5,
+    "max_queries": 5,
+    "pause_seconds": 1.0,
+    "timeout_seconds": 5,
+    "dataforseo": {},
+    "brave": {},
+    "reddit_enrichment": {},
+    "firecrawl": {}
+  }
+}

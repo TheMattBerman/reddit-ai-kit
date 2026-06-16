@@ -1,0 +1,4 @@
+keyword_or_prompt,intent_type,buyer_stage,google_query,thread_url,subreddit,thread_title,google_position,thread_age,last_activity,relevance_1_5,thread_credibility_1_5,product_fit_1_5,comment_survivability_1_5,mod_spam_risk_1_5,total_score,comment_angle,status,notes
+best [category] tool,tool recommendation,consideration,"best [category] tool site:reddit.com",,,,,,,,,,,,,,research,
+[competitor] alternative,alternative search,decision,"[competitor] alternative site:reddit.com",,,,,,,,,,,,,,research,
+how to [problem],problem solving,awareness,"how to [problem] site:reddit.com",,,,,,,,,,,,,,research,
